@@ -1,5 +1,5 @@
 
-![Banner](spider.png)
+![Banner](https://github.com/BirjuVachhani/spider/blob/master/spider.png)
 
 # Spider
 
